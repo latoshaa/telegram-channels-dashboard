@@ -1,0 +1,1 @@
+export type { Post, PostStatus } from './types';

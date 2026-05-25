@@ -1,0 +1,32 @@
+@import '../../../app/styles/variables';
+@import '../../../app/styles/mixins';
+
+.skeleton {
+  @include skeleton-loading;
+  border-radius: $border-radius;
+
+  &Text {
+    height: 16px;
+    margin-bottom: 8px;
+
+    &:last-child {
+      width: 60%;
+    }
+  }
+
+  &Title {
+    height: 24px;
+    width: 80%;
+    margin-bottom: 12px;
+  }
+
+  &Avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+  }
+
+  &Card {
+    height: 120px;
+  }
+}

@@ -1,0 +1,65 @@
+@import '../../app/styles/variables';
+@import '../../app/styles/mixins';
+
+.container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  &Title {
+    font-size: 28px;
+    font-weight: 700;
+    color: $gray-900;
+    margin-bottom: 8px;
+  }
+
+  &Subtitle {
+    font-size: 14px;
+    color: $gray-500;
+    margin-bottom: 32px;
+  }
+
+  &Grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+
+    @include mobile {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &Error {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: $border-radius-lg;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+
+    h3 {
+      color: $danger;
+      font-size: 20px;
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: $gray-500;
+      margin-bottom: 24px;
+    }
+
+    button {
+      padding: 10px 24px;
+      background: $primary;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.2s;
+
+      &:hover {
+        background: darken($primary, 10%);
+      }
+    }
+  }
+}

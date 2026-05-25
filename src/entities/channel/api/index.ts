@@ -1,0 +1,1 @@
+export { fetchChannels, fetchPostsByChannel, deletePost } from './mockApi';

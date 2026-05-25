@@ -1,0 +1,36 @@
+@import '../../../../app/styles/variables';
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+
+  &Pending {
+    background-color: rgba($status-pending, 0.1);
+    color: darken($status-pending, 10%);
+  }
+
+  &Published {
+    background-color: rgba($status-published, 0.1);
+    color: darken($status-published, 10%);
+  }
+
+  &Draft {
+    background-color: rgba($status-draft, 0.1);
+    color: darken($status-draft, 10%);
+  }
+
+  &Autoposting {
+    background-color: rgba($mode-autoposting, 0.1);
+    color: darken($mode-autoposting, 10%);
+  }
+
+  &Premoderation {
+    background-color: rgba($mode-premoderation, 0.1);
+    color: darken($mode-premoderation, 10%);
+  }
+}
